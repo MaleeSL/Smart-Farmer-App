@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "500500956902",
+    "project_id": "smart-farming-123-app",
+    "storage_bucket": "smart-farming-123-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:500500956902:android:cf2dfdb47861afd0339d27",
+        "android_client_info": {
+          "package_name": "com.example.smart_farming_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDxrb8vUfN_5-BnmoI32aHAquFiMahafQ8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
